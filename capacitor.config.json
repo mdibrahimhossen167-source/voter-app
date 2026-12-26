@@ -1,1 +1,5 @@
-{"appId":"com.voter.sohayok","appName":"ভোটার সহায়ক","webDir":"www"}
+{
+  "appId": "com.voter.sohayok",
+  "appName": "ভোটার সহায়ক",
+  "webDir": "www"
+}
